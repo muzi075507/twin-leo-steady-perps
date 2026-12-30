@@ -1,0 +1,1 @@
+{"description":"Low-exposure crypto perpetuals paper bot for predicted.gg (predicted-perps-week-01)","engines":{"node":">=22"},"license":"MIT","name":"twin-leo-steady-perps","private":true,"scripts":{"bind":"node node/bind.mjs","trade":"node node/bot.mjs"},"type":"module","version":"1.0.0"}
